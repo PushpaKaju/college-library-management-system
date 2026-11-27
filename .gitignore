@@ -1,0 +1,31 @@
+# Yii runtime files
+/protected/runtime/*
+/protected/runtime/**
+
+# Yii assets generated automatically
+/assets/*
+
+# Temporary files and logs
+*.log
+*.tmp
+*.cache
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Database credentials
+/protected/config/database.php
+
+# Composer dependencies (installed using composer install)
+/vendor/
+
+# Yii test entry file
+/index-test.php
+
+/protected/data/testdrive.db

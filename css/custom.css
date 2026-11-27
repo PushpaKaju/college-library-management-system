@@ -1,0 +1,169 @@
+
+/* =========================================
+   COLLEGE LIBRARY MANAGEMENT SYSTEM
+   Custom CSS
+========================================= */
+
+/* General body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.library-navbar {
+    background: linear-gradient(90deg, #14213d, #1d3557);
+    padding: 12px 20px;
+    width: 100%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Navbar container */
+.library-navbar .container-fluid {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+/* Logo */
+.library-navbar .navbar-brand {
+    color: #ffffff !important;
+    font-size: 21px;
+    font-weight: bold;
+    white-space: nowrap;
+    margin-right: 20px;
+}
+
+.library-navbar .navbar-brand:hover {
+    color: #fca311 !important;
+}
+
+/* Navbar links container */
+.library-navbar .navbar-collapse {
+    flex-grow: 1;
+}
+
+/* Navigation list */
+.library-navbar .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 2px;
+    margin-left: auto;
+}
+
+/* Individual links */
+.library-navbar .nav-link {
+    color: #ffffff !important;
+    padding: 9px 8px !important;
+    border-radius: 6px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.library-navbar .nav-link:hover {
+    background-color: #ffffff;
+    color: #14213d !important;
+}
+
+/* Active link */
+.library-navbar .nav-link.active {
+    background-color: #fca311;
+    color: #14213d !important;
+}
+
+/* Login button */
+.library-navbar .btn-login {
+    background-color: #fca311;
+    color: #14213d !important;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: 7px;
+    white-space: nowrap;
+    margin-left: 12px;
+}
+
+.library-navbar .btn-login:hover {
+    background-color: #ffba42;
+}
+
+/* Logout button */
+.library-navbar .btn-logout {
+    background-color: #dc3545;
+    color: #ffffff !important;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: 7px;
+    white-space: nowrap;
+    margin-left: 12px;
+}
+
+.library-navbar .btn-logout:hover {
+    background-color: #bb2d3b;
+}
+
+/* Hamburger button */
+.library-navbar .navbar-toggler {
+    border: 1px solid #ffffff;
+    padding: 8px 12px;
+}
+
+.library-navbar .navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.library-navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* =========================================
+   RESPONSIVE NAVIGATION
+========================================= */
+
+/* Tablet and smaller screens */
+@media (max-width: 1399.98px) {
+
+    .library-navbar .container-fluid {
+        flex-wrap: wrap;
+    }
+
+    .library-navbar .navbar-collapse {
+        flex-basis: 100%;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .library-navbar .navbar-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-left: 0;
+        gap: 4px;
+    }
+
+    .library-navbar .nav-link {
+        width: 100%;
+        white-space: normal;
+    }
+
+    .library-navbar .btn-login,
+    .library-navbar .btn-logout {
+        display: inline-block;
+        margin: 12px 0 0 0;
+    }
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #6c757d;
+}
